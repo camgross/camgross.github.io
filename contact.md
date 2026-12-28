@@ -26,12 +26,13 @@ subtitle: Book time or email — the fastest ways to reach me.
 
 <p>I welcome conversations about product leadership, Applied AI for product management, fractional consulting, and interesting builds.</p>
 
+{% if site.formspree_form_id and site.formspree_form_id != '' %}
 <div class="contact-block contact-secondary">
   <h2>Or send a message</h2>
   <p class="text-muted">Prefer a form? We'll reply by email. Scheduling or email above is usually faster.</p>
   <form
     id="contactForm"
-    action="{% if site.formspree_form_id and site.formspree_form_id != '' %}https://formspree.io/f/{{ site.formspree_form_id }}{% else %}https://formspree.io/{{ site.email }}{% endif %}"
+    action="https://formspree.io/f/{{ site.formspree_form_id }}"
     method="POST"
     data-contact-email="{{ site.email }}"
     {% if site.turnstile_site_key and site.turnstile_site_key != '' %}data-turnstile-site-key="{{ site.turnstile_site_key }}"{% endif %}
@@ -57,3 +58,4 @@ subtitle: Book time or email — the fastest ways to reach me.
     <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
   </form>
 </div>
+{% endif %}

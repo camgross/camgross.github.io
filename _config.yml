@@ -5,8 +5,8 @@ author:             Cam Gross
 baseurl:            ""
 url:                "https://camgross.github.io"
 
-# Contact form (Formspree) — verify cam@camgross.com at https://formspree.io/ after deploy
-# formspree_form_id:  "YOUR_FORM_ID"  # optional; overrides email endpoint if set
+# Contact form (Formspree). The form shows only when this is set.
+# Create a form in your Formspree account and paste its ID (the part after /f/).
 formspree_form_id:
 # turnstile_site_key: "YOUR_TURNSTILE_SITE_KEY"  # Cloudflare Turnstile — enable when spam appears
 turnstile_site_key:

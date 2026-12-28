@@ -4,6 +4,12 @@
 # (relative to the next Jekyll build). There is no Meetup API polling —
 # paste new events into this file when they are scheduled.
 
+- title: "Too Much, Not Enough, Just Right: Gen AI in Product"
+  date: 2027-01-21
+  summary: Dave Mathias and Jason Scherschligt on where generative AI helps product managers and where it quietly causes problems, from overreliance to waiting too long. Featured discussion, then audience questions and stories. Leave with your own guideline for when to use AI in product work.
+  home_summary: Dave Mathias and Jason Scherschligt on when to use generative AI in product work, and when not to.
+  meetup_url: https://www.meetup.com/applied_ai/events/317991733/
+
 - title: "AI in Product Workshop: AI-Powered Product Development Pipeline — Writ"
   date: 2026-08-26
   summary: Hands-on workshop with Adam Sellke on Writ, an open-source framework for contract-first AI development. Not for beginners — bring a laptop and your product idea.
