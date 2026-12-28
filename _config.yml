@@ -42,14 +42,15 @@ nav:
     url: /contact/
 
 repos:
+  - name: Minkaboard
+    featured: true
+    description: Multi-tenant HOA platform for self-managed Minnesota associations — Stripe dues, board transparency, MN-aware voting.
   - name: GED-Science-prep
     url: https://github.com/camgross/GED-Science-prep
     description: Intelligent textbook for GED Science — 12 chapters aligned to assessment targets.
   - name: boating-excursions
     url: https://github.com/camgross/boating-excursions
     description: Excursion scheduler for planning and managing outings.
-  - name: Minkaboard
-    description: Multi-tenant HOA platform for self-managed Minnesota associations — Stripe dues, board transparency, MN-aware voting.
   - name: Verdant
     url: https://verdanthome.lovable.app/
     description: Mindful indoor garden companion — AI plant ID, care tracking, and room organization.

@@ -9,7 +9,8 @@ subtitle: Builds, experiments, and interactive tools — side projects and proto
   <h2>Current builds</h2>
   <div class="card-grid">
     {% for repo in site.repos %}
-    <article class="card">
+    <article class="card{% if repo.featured %} card-featured{% endif %}">
+      {% if repo.featured %}<span class="tag">Now building</span>{% endif %}
       <h3>
         {% if repo.url %}
         <a href="{{ repo.url }}" rel="noopener noreferrer">{{ repo.name }}</a>

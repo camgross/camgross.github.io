@@ -32,4 +32,4 @@ subtitle: Selected product leadership — from medical missions to IoT healthcar
   <p><strong>Results:</strong> Beta release July 2022. SPARK designed to support, encourage, and reduce stress for family caregivers.</p>
 </article>
 
-<p class="text-muted">Additional experience — ZIMS modernization, TCF digital, Lifespark analytics — on the <a href="{{ '/resume/' | relative_url }}">resume</a>.</p>
+<p class="text-muted">Additional experience — ZIMS modernization, TCF digital, Lifespark analytics — available on request. <a href="{{ '/contact/' | relative_url }}">Get in touch</a>.</p>

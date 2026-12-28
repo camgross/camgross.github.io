@@ -430,6 +430,18 @@ img, svg {
   color: var(--gtm-orange);
 }
 
+.card-featured {
+  display: block;
+  grid-column: 1 / -1;
+  border-left: 4px solid var(--gtm-orange);
+  text-decoration: none;
+  color: inherit;
+}
+.card-featured h3 {
+  font-size: 1.25rem;
+  color: var(--gtm-navy);
+}
+
 .card-tile {
   display: flex;
   flex-direction: column;
