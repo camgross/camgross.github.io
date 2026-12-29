@@ -5,9 +5,9 @@ author:             Cam Gross
 baseurl:            ""
 url:                "https://camgross.github.io"
 
-# Contact form (Formspree). The form shows only when this is set.
-# Create a form in your Formspree account and paste its ID (the part after /f/).
-formspree_form_id:
+# Contact form: Google Apps Script web app URL (ends in /exec).
+# The form shows only when this is set. Setup: tools/contact-form/README.md
+contact_form_endpoint:
 # turnstile_site_key: "YOUR_TURNSTILE_SITE_KEY"  # Cloudflare Turnstile — enable when spam appears
 turnstile_site_key:
 
@@ -25,6 +25,17 @@ calendar_url:
 google_analytics:   G-Q1Z0EBR2PW
 
 markdown:           kramdown
+exclude:
+  - tools
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - package.json
+  - package-lock.json
+  - jekyll-theme-clean-blog.gemspec
+  - bin
+  - LICENSE
+  - screenshot.png
 plugins:
   - jekyll-feed
   - jekyll-sitemap

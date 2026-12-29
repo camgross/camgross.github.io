@@ -65,14 +65,18 @@
     status.textContent = '';
     status.className = 'form-status';
 
-    var data = new FormData(form);
+    // Sent as a plain form post so Google Apps Script can read the fields.
+    var data = new URLSearchParams(new FormData(form));
     fetch(form.action, {
       method: 'POST',
-      body: data,
-      headers: { Accept: 'application/json' }
+      body: data
     })
       .then(function (res) {
-        if (res.ok) {
+        if (!res.ok) throw new Error('Send failed');
+        return res.json();
+      })
+      .then(function (result) {
+        if (result && result.ok) {
           status.textContent = 'Thanks — your message was sent.';
           status.className = 'form-status success';
           form.reset();
@@ -80,7 +84,8 @@
             window.turnstile.reset(turnstileContainer);
           }
         } else {
-          throw new Error('Send failed');
+          status.textContent = (result && result.error) || ('Something went wrong. Email ' + contactEmail + ' directly.');
+          status.className = 'form-status error';
         }
       })
       .catch(function () {
